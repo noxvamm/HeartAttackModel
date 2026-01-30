@@ -20,10 +20,11 @@ patient_test1 = np.array([[63, 1, 3, 145, 233, 1, 0, 150, 0, 2.3, 0, 0, 1]])
 patient_test2 = np.array([[35, 0, 1, 110, 180, 0, 0, 180, 0, 0, 1, 0, 2]]) # risque faible 
 patient_test3 = np.array([[67, 1, 4, 160, 290, 1, 2, 105, 1, 3.0, 3, 2, 3]]) # risque eleve
 patient_test4 = np.array([[42, 1, 3, 140, 320, 0, 1, 150, 0, 1.2, 2, 0, 2]]) # modere/eleve
+patient_test5 = np.array([[70, 1, 1, 130, 220, 0, 0, 120, 0, 1.5, 2, 2, 3]]) # risque eleve
 
 # 3. Diagnostic instantané
 # On récupère la valeur brute (entre 0 et 1)
-prediction_brute = model.predict(patient_test3, verbose=0)[0][0]
+prediction_brute = model.predict(patient_test5, verbose=0)[0][0]
 
 # Logique de décision (Seuil à 0.5)
 if prediction_brute > 0.5:
