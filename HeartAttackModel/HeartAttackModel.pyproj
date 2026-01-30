@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>75810f2c-86a9-4743-a1c5-88eaccefd073</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>demo.py</StartupFile>
+    <StartupFile>HeartAttackModel.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
